@@ -1,0 +1,14 @@
+{
+  "name": "nln-blocks-confirmed-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: Solana confirmed blocks (JavaScript)",
+  "main": "blocks_confirmed.js",
+  "scripts": {
+    "start": "node blocks_confirmed.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

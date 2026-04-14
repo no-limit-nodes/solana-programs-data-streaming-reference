@@ -1,0 +1,26 @@
+syntax = "proto3";
+package nln.stream.v1;
+
+option go_package = "nln-transfers/pb";
+
+service StreamService {
+  rpc Subscribe(SubscribeRequest) returns (stream SubscribeResponse);
+}
+
+message SubscribeRequest {
+  string topic = 1;
+  OutputFormat format = 2;
+}
+
+enum OutputFormat {
+  PROTO = 0;
+  JSON = 1;
+}
+
+message SubscribeResponse {
+  string topic = 1;
+  int64 partition = 2;
+  int64 offset = 3;
+  int64 timestamp_ms = 4;
+  bytes payload = 5;
+}

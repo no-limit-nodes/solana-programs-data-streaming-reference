@@ -1,0 +1,14 @@
+{
+  "name": "nln-meteora-pools-swaps-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: Meteora Pools swaps (JavaScript)",
+  "main": "pools_swaps.js",
+  "scripts": {
+    "start": "node pools_swaps.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

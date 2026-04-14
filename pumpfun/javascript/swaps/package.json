@@ -1,0 +1,14 @@
+{
+  "name": "nln-pumpfun-swaps-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: PumpFun swap events (JavaScript)",
+  "main": "swaps.js",
+  "scripts": {
+    "start": "node swaps.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

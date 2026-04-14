@@ -1,0 +1,14 @@
+{
+  "name": "nln-pumpfun-trade-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: PumpFun trade events (JavaScript)",
+  "main": "trade.js",
+  "scripts": {
+    "start": "node trade.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

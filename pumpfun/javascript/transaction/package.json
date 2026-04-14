@@ -1,0 +1,14 @@
+{
+  "name": "nln-pumpfun-transaction-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: PumpFun transaction events (JavaScript)",
+  "main": "transaction.js",
+  "scripts": {
+    "start": "node transaction.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

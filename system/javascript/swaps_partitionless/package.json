@@ -1,0 +1,14 @@
+{
+  "name": "nln-swaps-partitionless-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: Solana DEX swaps partitionless (JavaScript)",
+  "main": "swaps_partitionless.js",
+  "scripts": {
+    "start": "node swaps_partitionless.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

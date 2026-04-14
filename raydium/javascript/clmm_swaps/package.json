@@ -1,0 +1,14 @@
+{
+  "name": "nln-raydium-clmm-swaps-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: Raydium CLMM swaps (JavaScript)",
+  "main": "clmm_swaps.js",
+  "scripts": {
+    "start": "node clmm_swaps.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}

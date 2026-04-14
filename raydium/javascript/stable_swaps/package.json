@@ -1,0 +1,14 @@
+{
+  "name": "nln-raydium-stable-swaps-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoLimitNodes streaming reference: Raydium Stable swaps (JavaScript)",
+  "main": "stable_swaps.js",
+  "scripts": {
+    "start": "node stable_swaps.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.0",
+    "@grpc/proto-loader": "^0.7.13"
+  }
+}
