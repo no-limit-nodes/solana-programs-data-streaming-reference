@@ -510,6 +510,18 @@ PRs welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the checklist, style g
 - [Orca](https://www.orca.so)
 - [Meteora](https://www.meteora.ag)
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [yellowstone-grpc-typescript-client](https://github.com/no-limit-nodes/yellowstone-grpc-typescript-client): Yellowstone gRPC client in TypeScript with filters, keepalive and reconnects
+- [every-solana-program-decoded](https://github.com/no-limit-nodes/every-solana-program-decoded): Instruction and event reference for 37 Solana programs
+- [hyperpipes-consumers](https://github.com/no-limit-nodes/hyperpipes-consumers): Read decoded Solana events from Kafka, Redpanda, Redis, NATS and ClickHouse
+- [solana-new-pool-alert-bot](https://github.com/no-limit-nodes/solana-new-pool-alert-bot): Detect new Raydium, Meteora, Orca and PumpSwap pools over Yellowstone gRPC
+- [solana-mev-data-reference](https://github.com/no-limit-nodes/solana-mev-data-reference): Definitions and a JSON Schema for Solana MEV, arbitrage and DEX data
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
